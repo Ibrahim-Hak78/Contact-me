@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Contact Me</title>
+<style>
+body {
+    font-family: sans-serif;
+    background: #f2f2f2;
+}
+.box {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+input, textarea, button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+}
+button {
+    background: #333;
+    color: white;
+    border: none;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h3>ارسال پیام به من</h3>
+
+<form action="https://formspree.io/f/XXXXYYYY" method="POST">
+    <input type="text" name="name" placeholder="نام شما" required>
+    <textarea name="message" placeholder="پیام شما" required></textarea>
+    <button type="submit">ارسال</button>
+</form>
+
+</div>
+</body>
+</html>
